@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BarberShop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #111;
+            color: white;
+        }
+
+        header {
+            background: black;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            border-bottom: 2px solid gold;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438') center/cover;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 15px 25px;
+            background: gold;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+        }
+
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #222;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid gold;
+        }
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            border-top: 2px solid gold;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    Barbería Elegante ✂️
+</header>
+
+<section class="hero">
+    <h1>Tu estilo, nuestra pasión</h1>
+    <p>Cortes modernos y clásicos para caballeros</p>
+    <a class="btn" href="https://wa.me/50431841608" target="_blank">
+        Reservar por WhatsApp
+    </a>
+</section>
+
+<section class="section">
+    <h2>Nuestros Servicios</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Corte de Cabello</h3>
+            <p>Limpio, moderno y profesional.</p>
+        </div>
+
+        <div class="card">
+            <h3>Arreglo de Barba</h3>
+            <p>Perfilado y cuidado de barba.</p>
+        </div>
+
+        <div class="card">
+            <h3>Corte + Barba</h3>
+            <p>Combo completo con descuento.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Ubicación</h2>
+    <p>Estamos ubicados en el centro de la ciudad</p>
+    <iframe 
+        src="https://www.google.com/maps?q=Tegucigalpa&output=embed" 
+        width="100%" 
+        height="300" 
+        style="border:0; border-radius:10px; margin-top:20px;">
+    </iframe>
+</section>
+
+<footer>
+    <p>© 2026 Barbería Elegante | Página creada por Jhonn Web Services</p>
+</footer>
+
+</body>
+</html>
